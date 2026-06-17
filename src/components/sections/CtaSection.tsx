@@ -6,10 +6,10 @@ import { SocialStack } from '@/components/primitives/SocialStack'
 
 export function CtaSection() {
   return (
-    <section id="cta" className="relative bg-background">
+    <section id="cta" className="section-fade-top relative bg-background">
       <div className="relative w-full">
         <video
-          className="block h-auto w-full"
+          className="block h-auto w-full brightness-[0.92]"
           src={CTA_VIDEO_URL}
           muted
           autoPlay
@@ -19,7 +19,8 @@ export function CtaSection() {
           aria-hidden="true"
         />
 
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-background/30 via-transparent to-background/20" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-background/50 via-transparent to-background/30" />
+        <div className="space-vignette pointer-events-none absolute inset-0" />
 
         <div className="absolute inset-0 flex items-center justify-end px-6 py-16 md:px-10 lg:px-16">
           <motion.div
@@ -33,7 +34,7 @@ export function CtaSection() {
               Go beyond
             </CondimentAccent>
 
-            <h2 className="font-grotesk text-[16px] uppercase leading-[1.15] text-cream sm:text-[28px] md:text-[40px] lg:text-[60px]">
+            <h2 className="font-grotesk text-[16px] uppercase leading-[1.15] text-cream drop-shadow-[0_2px_24px_rgba(1,8,40,0.7)] sm:text-[28px] md:text-[40px] lg:text-[60px]">
               <span className="mb-4 block sm:mb-6 md:mb-8 lg:mb-12">
                 Join us.
               </span>

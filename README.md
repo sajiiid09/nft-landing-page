@@ -13,10 +13,11 @@ A cinematic Web3 NFT landing page built from the MotionSites `orbis-nft-landing`
 
 ## Sections
 
-1. **Hero** — Full-bleed seamless video loop, inline navbar, headline with Condiment accent, social icons
+1. **Hero** — Full-bleed seamless video loop, fixed navbar, headline with Condiment accent, social icons
 2. **About** — Intro video, Hello/Orbis headline, decorative mono paragraphs
 3. **Collection** — NFT grid with rarity scores and purple CTA buttons
 4. **CTA** — Native-aspect video with right-aligned manifesto and stacked social bar
+5. **Footer** — Minimal brand bar with nav links, copyright, and social icons
 
 ## Development
 

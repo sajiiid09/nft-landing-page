@@ -40,7 +40,7 @@ type SocialStackProps = {
 export function SocialStack({ variant }: SocialStackProps) {
   if (variant === 'hero-desktop') {
     return (
-      <div className="absolute right-6 top-28 z-20 hidden flex-col gap-3 lg:right-10 lg:top-32 lg:flex xl:right-16">
+      <div className="absolute right-6 top-36 z-20 hidden flex-col gap-3 lg:right-10 lg:top-40 lg:flex xl:right-16">
         {SOCIAL_ITEMS.map((item) => (
           <SocialButton
             key={item.label}

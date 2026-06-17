@@ -7,7 +7,10 @@ import { SeeAllCreatorsButton } from '@/components/primitives/SeeAllCreatorsButt
 
 export function CollectionSection() {
   return (
-    <section id="gallery" className="bg-background py-16 md:py-24 lg:py-32">
+    <section
+      id="gallery"
+      className="section-fade-top bg-background py-16 md:py-24 lg:py-32"
+    >
       <div className="mx-auto max-w-[1831px] px-6 md:px-10 lg:px-16">
         <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
           <motion.div

@@ -11,14 +11,15 @@ export function AboutSection() {
   return (
     <section
       id="about"
-      className="relative min-h-screen overflow-hidden bg-background"
+      className="section-fade-top relative min-h-screen overflow-hidden bg-background"
     >
       <VideoBackground
         src={ABOUT_VIDEO_URL}
-        className="absolute inset-0 h-full w-full scale-[1.02] object-cover"
+        className="absolute inset-0 h-full w-full scale-[1.03] object-cover brightness-[0.9]"
       />
 
       <div className="space-vignette pointer-events-none absolute inset-0 z-[1]" />
+      <div className="noise-overlay pointer-events-none absolute inset-0 z-[1] opacity-[0.08] mix-blend-overlay" />
 
       <div className="relative z-10 mx-auto max-w-[1831px] px-6 py-16 md:px-10 md:py-24 lg:px-16 lg:py-32">
         <div className="flex flex-col gap-12 lg:flex-row lg:items-start lg:justify-between lg:gap-16">
@@ -29,7 +30,7 @@ export function AboutSection() {
             viewport={{ once: true, margin: '-100px' }}
             transition={{ duration: 0.7, ease: EASE_FADE_UP }}
           >
-            <h2 className="font-grotesk text-[32px] uppercase leading-[1.05] text-cream sm:text-[40px] md:text-[50px] lg:text-[60px]">
+            <h2 className="font-grotesk text-[32px] uppercase leading-[1.05] text-cream drop-shadow-[0_2px_24px_rgba(1,8,40,0.6)] sm:text-[40px] md:text-[50px] lg:text-[60px]">
               Hello!
               <br />
               I&apos;m orbis
